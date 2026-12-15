@@ -1,0 +1,19 @@
+{
+    "name": "April10th Games",
+    "updated": "2026-12-13",
+    "games": [
+        {
+            "id": "day-after-day",
+            "title": "April10th, day after day",
+            "developer": "April10th Studios",
+            "verified": true,
+            "featured": true,
+            "tagline": "Proyecto principal de nuestra saga indie.",
+            "description": "Proyecto principal de nuestra saga indie de videojuegos y prototipos interactivos.",
+            "genres": ["Indie"],
+            "version": "0.1.0",
+            "status": "available",
+            "links": { "itch": "https://april10th-studios.itch.io/" }
+        }
+    ]
+}
