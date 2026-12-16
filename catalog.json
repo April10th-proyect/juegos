@@ -5,6 +5,9 @@
         {
             "id": "day-after-day",
             "title": "April10th, day after day",
+            "cover": "Nueva%20carpeta/portada.png",
+"hero": "Nueva%20carpeta/hero.png",
+"screenshots": ["Nueva%20carpeta/Captura1.PNG", "Nueva%20carpeta/Captura2.PNG"],
             "developer": "April10th Studios",
             "verified": true,
             "featured": true,
